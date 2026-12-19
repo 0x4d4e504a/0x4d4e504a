@@ -1,7 +1,7 @@
-<!-- Banner -->
+<!-- Banner 
 <p align="center">
   <img src="banner.png" alt="Pierre Colomas Banner" width="100%" />
-</p>
+</p>-->
 
 ## About Me
 Hi, I’m **Mario**, Full-Stack Developer at **Holberton School Toulouse**.  
