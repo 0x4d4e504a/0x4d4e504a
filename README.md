@@ -16,8 +16,8 @@ Currently seeking a **Full-Stack apprenticeship starting September 2026** to con
 
 ## GitHub Stats
 <p align="center">
-  <a href="https://github.com/writingway">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=writingway&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <a href="https://github.com/0x4d4e504a">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=0x4d4e504a&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
   </a>
 </p>
 
